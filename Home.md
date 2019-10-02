@@ -1,0 +1,2 @@
+¿Como funciona un led?
+Un led se define como un diodo el cual permite el paso de la corriente en un solo sentido. Cuando la corriente pasa a través de él se dice que el diodo se encuentra polarizado directamente y es en este momento que comienza a emitir luz. El led se compone de un cátodo y un ánodo, que son dos conectores que permiten la conexión con la corriente eléctrica, en su interior se encuentran la copa reflectora, el semiconductor, el hilo conductor y la capsula plástica. 
