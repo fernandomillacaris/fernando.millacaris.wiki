@@ -4,7 +4,7 @@ La potencia de trabajo de un led se encuentra entre los 1.7 y 3.3 Voltios.
 
 El primer circuito realizado en la experiencia es el siguiente:
 
-![](https://www.tinkercad.com/things/848TglYhd9N-incredible-jofo-curcan/editel)
+![](https://github.com/fernandomillacaris/fernando.millacaris/blob/master/circuitoblink.png)
 
 
 
