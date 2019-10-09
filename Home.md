@@ -7,9 +7,5 @@ El primer circuito realizado en la experiencia es el siguiente:
 ![](https://github.com/fernandomillacaris/fernando.millacaris/blob/master/circuitoblink.png)
 
 El codigo de programacion de este corcuito es el siguiente:
-
-
-programablink
-
-
+https://github.com/fernandomillacaris/fernando.millacaris/blob/master/programablink
 
