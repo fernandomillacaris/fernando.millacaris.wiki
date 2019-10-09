@@ -6,6 +6,11 @@ El primer circuito realizado en la experiencia es el siguiente:
 
 ![](https://github.com/fernandomillacaris/fernando.millacaris/blob/master/circuitoblink.png)
 
-El codigo de programacion de este corcuito es el siguiente:
+El codigo de programacion de este circuito es el siguiente:
 https://github.com/fernandomillacaris/fernando.millacaris/blob/master/programablink
 
+El segundo circuito realizado en la experiencia es el siguiente:
+![](https://github.com/fernandomillacaris/fernando.millacaris/blob/master/circuitofor.png)
+
+El codigo de programacion de este circuito es el siguiente:
+https://github.com/fernandomillacaris/fernando.millacaris/blob/master/CicloFor
