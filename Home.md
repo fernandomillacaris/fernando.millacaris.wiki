@@ -8,7 +8,7 @@ El primer circuito realizado en la experiencia es el siguiente:
 
 El codigo de programacion de este corcuito es el siguiente:
 
-https://github.com/fernandomillacaris/fernando.millacaris/blob/master/programablink
+
 
 
 
