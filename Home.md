@@ -8,9 +8,11 @@ El primer circuito realizado en la experiencia es el siguiente:
 
 El codigo de programacion de este circuito es el siguiente:
 https://github.com/fernandomillacaris/fernando.millacaris/blob/master/programablink
+El cual consiste básicamente es prender las luces de los led en orden, uno a la vez, para lo cual el Arduino manda la señal de encender el pin 13 en 1000 milisegundos y luego apagar este pin en otros 1000 milisegundos. Es el mismo procedimiento para el pin 12 y 11.
 
 El segundo circuito realizado en la experiencia es el siguiente:
 ![](https://github.com/fernandomillacaris/fernando.millacaris/blob/master/circuitofor.png)
 
 El codigo de programacion de este circuito es el siguiente:
 https://github.com/fernandomillacaris/fernando.millacaris/blob/master/CicloFor
+Este código consiste en la utilización de un ciclo For, el cual se realiza gracias a la función "loop" que integra un contador "i". Este contador va multiplicado al tiempo de encendido y apagado para que cuando el contador aumente, también lo lo haga el tiempo de prendido y apagado. 
